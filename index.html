@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JavaScript, HTML va CSS bo‘yicha bilimingizni sinab ko‘ring.">
+  <title>AzimsTest — Frontend test platformasi</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+  <script src="account.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div id="home" class="app-shell">
+    <header class="site-header">
+      <div class="wrap header-inner"><a href="#home" aria-label="AzimsTest — bosh sahifa"><span class="brand"><span
+              class="brand-icon"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-14-4 18"></path>
+              </svg></span><span>Azims<span>Test</span></span></span></a>
+        <nav aria-label="Asosiy navigatsiya"><a href="#home" aria-current="location">Bosh sahifa</a><a
+            href="#testlar">Testlar</a><a href="#biz-haqimizda">Biz haqimizda</a>
+        </nav>
+        <div class="header-actions">
+          <button class="button button-secondary theme-toggle" id="theme-toggle" type="button" aria-label="Qorong‘i rejim" aria-pressed="false">☾</button>
+          <a class="button button-secondary account-link" href="kirish.html">Kirish</a>
+        </div>
+      </div>
+    </header>
+    <main id="home-content" class="wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy"><span class="eyebrow"><i aria-hidden="true"></i>FRONTEND TEST PLATFORMASI</span>
+          <h1 id="hero-title">Bilimingizni<br><span>sinab ko‘ring<span class="period">.</span></span>
+          </h1>
+          <p>JavaScript, HTML va CSS bo‘yicha bilimingizni tekshiring. Mavzuni tanlang, testni yeching va natijangizni
+            darhol bilib oling.
+          </p><a class="button button-primary" href="#testlar">Testlarni ko‘rish <svg aria-hidden="true" width="18"
+              height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 12h15m-6-6 6 6-6 6"></path>
+            </svg></a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-header"><span>FIG 01 <b>/</b> TEST MUHITI</span><span>FRONTEND LAB</span>
+          </div>
+          <div class="cross cross-one">
+          </div>
+          <div class="cross cross-two">
+          </div>
+          <div class="terminal">
+            <div class="terminal-header"><span
+                class="terminal-dots"><i></i><i></i><i></i></span><span>azimstest.js</span><svg aria-hidden="true"
+                width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-14-4 18"></path>
+              </svg>
+            </div>
+            <div class="terminal-code">
+              <div><span>01</span><code class="comment">// Frontend mashg‘uloti</code>
+              </div>
+              <div><span>02</span><code><em>const</em> test = {</code>
+              </div>
+              <div><span>03</span><code>  mavzular: [<b>'JS'</b>, <b>'HTML'</b>, <b>'CSS'</b>],</code>
+              </div>
+              <div><span>04</span><code>  savollar: <em>20</em>,</code>
+              </div>
+              <div><span>05</span><code>  vaqt: <em>30</em>,</code>
+              </div>
+              <div><span>06</span><code>}</code>
+              </div>
+              <div><span>07</span><code><b>boshlash</b>(test);<i class="caret"></i></code>
+              </div>
+            </div>
+          </div>
+          <div class="visual-footer"><span><i></i> TESTGA TAYYOR</span><span>01 — 03</span>
+          </div>
+        </div>
+      </section>
+      <section id="testlar" class="home-section" aria-labelledby="tests-title">
+        <div class="section-heading">
+          <div><span class="eyebrow"><i aria-hidden="true"></i>01 / MAVZULAR</span>
+            <h2 id="tests-title">Testlar
+            </h2>
+            <p>Mavzuni tanlang va o‘z darajangizni aniqlang.
+            </p>
+          </div><span class="section-count">[ 03 TA TEST ]</span>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card js">
+            <div class="topic-art" aria-hidden="true"><span class="topic-index">/ 01</span>
+              <div class="topic-mark">{ JS }
+              </div><span class="topic-snippet">const ready = true;</span>
+            </div>
+            <div class="topic-copy">
+              <h3>JavaScript
+              </h3>
+              <p>O‘zgaruvchilar, funksiyalar va mantiq.
+              </p>
+              <div class="topic-meta"><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"></path>
+                  </svg> 20 savol</span><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 7v5l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path>
+                  </svg> 30 daqiqa</span>
+              </div><button class="button topic-button" data-start="js" type="button"
+                aria-label="JavaScript testini boshlash">Boshlash <svg aria-hidden="true" width="18" height="18"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M4 12h15m-6-6 6 6-6 6"></path>
+                </svg></button>
+            </div>
+          </article>
+          <article class="topic-card html">
+            <div class="topic-art" aria-hidden="true"><span class="topic-index">/ 02</span>
+              <div class="topic-mark">&lt; HTML &gt;
+              </div><span class="topic-snippet">&lt;main&gt; &lt;/main&gt;</span>
+            </div>
+            <div class="topic-copy">
+              <h3>HTML
+              </h3>
+              <p>Teglar, semantika va sahifa tuzilishi.
+              </p>
+              <div class="topic-meta"><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"></path>
+                  </svg> 20 savol</span><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 7v5l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path>
+                  </svg> 30 daqiqa</span>
+              </div><button class="button topic-button" data-start="html" type="button"
+                aria-label="HTML testini boshlash">Boshlash <svg aria-hidden="true" width="18" height="18"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M4 12h15m-6-6 6 6-6 6"></path>
+                </svg></button>
+            </div>
+          </article>
+          <article class="topic-card css">
+            <div class="topic-art" aria-hidden="true"><span class="topic-index">/ 03</span>
+              <div class="topic-mark">.CSS { }
+              </div><span class="topic-snippet">display: grid;</span>
+            </div>
+            <div class="topic-copy">
+              <h3>CSS
+              </h3>
+              <p>Uslublar, maket va moslashuvchan dizayn.
+              </p>
+              <div class="topic-meta"><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"></path>
+                  </svg> 20 savol</span><span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M12 7v5l3 2m6-2a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path>
+                  </svg> 30 daqiqa</span>
+              </div><button class="button topic-button" data-start="css" type="button"
+                aria-label="CSS testini boshlash">Boshlash <svg aria-hidden="true" width="18" height="18"
+                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M4 12h15m-6-6 6 6-6 6"></path>
+                </svg></button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="biz-haqimizda" class="about home-section" aria-labelledby="about-title">
+        <div class="about-copy"><span class="eyebrow"><i aria-hidden="true"></i>02 / LOYIHA</span>
+          <h2 id="about-title">Biz haqimizda
+          </h2>
+          <p>AzimsTest — frontend asoslarini o‘rganayotganlar uchun o‘zbek tilidagi test platformasi. Har bir test qaysi
+            mavzuni yaxshi bilishingizni va nimalarni takrorlash kerakligini ko‘rsatadi.
+          </p><a class="text-link" href="#testlar">Mavzularni tanlash <svg aria-hidden="true" width="16" height="16"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M6 18 18 6M8 6h10v10"></path>
+            </svg></a>
+        </div>
+        <div class="about-visual" aria-hidden="true"><span class="about-label">FIG 02 / O‘RGANISH JARAYONI</span>
+          <div class="about-flow"><span>01 <b>Tanlang</b></span><span>02 <b>Sinang</b></span><span>03
+              <b>O‘rganing</b></span>
+          </div>
+          <div class="cross cross-two">
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="test-view" hidden>
+    </div>
+    <footer class="site-footer">
+      <div class="wrap footer-inner"><a href="#home"><span class="brand"><span class="brand-icon"><svg
+                aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m8 7-5 5 5 5m8-10 5 5-5 5m-2-14-4 18"></path>
+              </svg></span><span>Azims<span>Test</span></span></span></a><span>Muhammadazim tomonidan
+          yaratilgan</span><a class="footer-up" href="#home" aria-label="Sahifa boshiga"><svg aria-hidden="true"
+            width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20V5m-6 6 6-6 6 6"></path>
+          </svg></a>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
